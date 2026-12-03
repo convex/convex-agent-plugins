@@ -10,9 +10,9 @@ Take the current project from local to a live, shareable URL: deploy the Convex 
 1. If on an anonymous deployment, claim/persist it to the cloud (Tier-2 sign-in).
 2. `convex deploy` the backend.
 3. Build the web app (static export) and upload via the moderated publish gateway → returns the *.convex.app URL.
-4. Give the user the live URL; offer a custom domain (own one → `domains`; find/buy → `labs-acquire-domain`).
+4. Give the user the live URL; if they own a domain, offer to connect it with `domains`.
 
 ## Rules
 - Publishing is a privileged action — it runs through the control plane after the moderation gate; the agent never holds the deploy key.
 - Confirm before publishing (it produces a public URL).
-- Offer a custom domain after a successful publish: `domains` if the user owns one, `labs-acquire-domain` to find/buy.
+- After a successful publish, offer `domains` if the user owns a domain.
